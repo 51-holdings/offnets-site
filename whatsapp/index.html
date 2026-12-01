@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="refresh" content="2;url=https://offnets.io/whatsapp">
+<title>Offnets · abrindo o WhatsApp</title>
+<style>
+:root{--bg:#e7e8eb;--tx:#1c1d20;--mu:#55585f;--ln:#1c1d20}
+@media (prefers-color-scheme:dark){:root{--bg:#131315;--tx:#ebebee;--mu:#a3a5ac;--ln:#ebebee}}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif;padding:16px}
+main{max-width:420px}p{color:var(--mu)}a{color:var(--ln)}
+</style>
+</head>
+<body>
+<main>
+<h1 style="font-size:20px;margin:0 0 8px">Abrindo o WhatsApp do Offnets</h1>
+<p>Esta página só leva você à conversa com a AI do Offnets, com o seu convite. Nada é guardado aqui.</p>
+<p><a id="ir" href="https://offnets.io/whatsapp">Se o WhatsApp não abrir sozinho, toque aqui.</a></p>
+</main>
+<script>
+// 01/12/2026: o link "pelo site" do convite (offnets.org/whatsapp?c=<código>) e o link fixo (sem código) seguem para o servidor,
+// que monta o wa.me do chip vigente (worker.js, /whatsapp). O código do convite vai junto, no query string.
+(function () {
+  var destino = "https://offnets.io/whatsapp" + (window.location.search || "");
+  document.getElementById("ir").href = destino;
+  window.location.replace(destino);
+})();
+</script>
+</body>
+</html>
